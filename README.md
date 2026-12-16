@@ -44,7 +44,7 @@ Websites, APIs and full-stack experiments.
 Arch Linux, Hyprland, shell scripts and random system experiments.
 
 ## `~/github`
-
+![Hackatime Stats](https://github-readme-stats.hackclub.com/api?username=YOUR_USERNAME&layout=compact&cache_seconds=0&langs_count=8)
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=dulsara-pieris&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=00000000" />
 </p>
